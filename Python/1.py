@@ -1,0 +1,10 @@
+a=1
+b=2
+c=3
+d=4
+A=a
+B=b
+C=c
+D=d
+Alp=[A,B,C,D]
+print(Alp[0],Alp[2])

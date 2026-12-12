@@ -1,0 +1,10 @@
+You Deposited Rs 10000 and Your balance is 30000
+You Deposited Rs 1111 and Your balance is 21111
+You Deposited Rs 1234 and Your balance is 21234
+You Deposited Rs 2000 and Your balance is 22000
+You Deposited Rs 1200 and Your balance is 21200
+You Deposited Rs 2333 and Your balance is 22333
+You Have Withdrawn Rs 23333 and Your balance is -3333
+You Deposited Rs 2000 and Your balance is 22000
+You Deposited Rs 2000 and Your balance is 22000
+You Have Withdrawn Rs 5478 and Your balance is 14522
